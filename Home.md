@@ -1,0 +1,1 @@
+Welcome to the buddypress-group-email-subscription wiki!

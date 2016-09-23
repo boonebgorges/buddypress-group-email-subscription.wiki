@@ -1,6 +1,6 @@
 ## Intro
 
-To manage GES emails in BP 2.5, navigate to "Emails" page in the WordPress admin dashboard and do a search for `"ges"`.  You should see four emails created by GES that looks like this:
+To manage GES emails in BP 2.5, navigate to the "Emails" page in the WordPress admin dashboard and do a search for `"ges"`.  You should see four emails created by GES that looks like this:
 
 ![Screenshot of BuddyPress Emails dashboard](https://cloud.githubusercontent.com/assets/505921/18798316/cb95ec3a-8186-11e6-84c8-1c8cbefb8dca.png)
 
@@ -12,7 +12,7 @@ BuddyPress 2.5 introduced native emails, which includes a [Tokens](https://codex
 
 For GES 3.7.0, we are adding support for BuddyPress 2.5 and with that, some custom tokens of our own:
 
-### Activity sendouts:
+### Activity sendouts
 
 - `{{ges.action}}` - The activity action used by GES. Includes HTML. eg. `[Ray] started the topic [Awesome] in the forum [Awesome]`.
 - `{{ges.subject}}` - The subject line used by GES.  This is basically the same as `{{ges.action}}`, but without HTML tags.
@@ -34,7 +34,7 @@ The following tokens are un-used in the default email content:
 
 ***
 
-### Digest sendouts:
+### Digest sendouts
 
 - `{{ges.digest-summary}}` - For daily digests, shows a list of groups that has activity listed in the email for the recipient.  Weekly digest emails do not display anything.
 - `{{ges.subject}}` - The subject line used by GES.
@@ -54,7 +54,7 @@ The following tokens are un-used in the default email content:
 
 ***
 
-### Welcome email sendouts:
+### Welcome email sendouts
 
 (This email is sent when a group administrator sends a welcome email from `example.com/groups/MY-GROUP/admin/notifications`)
 
@@ -69,7 +69,7 @@ The following tokens are un-used in the default email content:
 
 ***
 
-### Notice sendouts:
+### Notice sendouts
 
 (This email is sent when a group administrator sends a group notice from `example.com/groups/MY-GROUP/admin/notifications`)
 

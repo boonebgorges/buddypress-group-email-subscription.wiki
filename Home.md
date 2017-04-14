@@ -52,7 +52,7 @@ https://wordpress.org/support/topic/encoding-problem-danish-characters/#post-901
 
 --
 
-#### (3) Can I send emails in batches?
+#### (4) Can I send emails in batches?
 
 If your host imposes a limit on the number of emails you can send, you might want the ability to throttle or send emails in batches.
 

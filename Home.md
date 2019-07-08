@@ -49,11 +49,3 @@ To fix this in WP Better Emails, add the following code snippet:
 
 Source:
 https://wordpress.org/support/topic/encoding-problem-danish-characters/#post-9010504
-
---
-
-#### (4) Can I send emails in batches?
-
-If your host imposes a limit on the number of emails you can send, you might want the ability to throttle or send emails in batches.
-
-One user has [confirmed](https://github.com/boonebgorges/buddypress-group-email-subscription/issues/36#issuecomment-12685662) that the [Mail Queues](https://wordpress.org/extend/plugins/mail-queues/) plugin works for them.

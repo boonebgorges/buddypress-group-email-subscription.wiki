@@ -12,6 +12,12 @@ Or, use the following code snippet in [wp-content/plugins/bp-custom.php](http://
 
     add_filter( 'bbp_is_site_public', '__return_true' );
 
+Since bbPress 2.6.0, you also need to ensure that "Allow topic and reply revision logging" is checked under **Settings > Forums** in the WP admin dashboard.
+
+Or, you can use the following code snippet in [wp-content/plugins/bp-custom.php](http://codex.buddypress.org/developer/customizing/bp-custom-php/):
+
+    add_filter( 'bbp_allow_revisions', '__return_true' );
+
 --
 
 ##### (2) `ALTERNATE_WP_CRON` does not work properly

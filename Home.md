@@ -20,21 +20,7 @@ Or, you can use the following code snippet in [wp-content/plugins/bp-custom.php]
 
 --
 
-##### (2) `ALTERNATE_WP_CRON` does not work properly
-
-If you are using `ALTERNATE_WP_CRON` in wp-config.php, digests in BP Group Email Subscription will not work properly due to a WordPress core bug.
-
-You can patch WordPress temporarily until WordPress address the problem.
-
-See:
-https://core.trac.wordpress.org/attachment/ticket/24160/24160.01.patch
-
-Original bug report:
-https://wordpress.org/support/topic/digests-containing-empty-content-when-running-alternate_wp_cron
-
---
-
-#### (3) I upgraded to v3.7.0 and foreign characters look incorrect in my email. Why?
+#### (2) I upgraded to v3.7.0 and foreign characters look incorrect in my email. Why?
 
 v3.7.0 was released with BuddyPress native HTML email support in mind.  This changed the way the plain-text email content is rendered, which affects 3rd-party email plugins like WP Better Emails.
 
